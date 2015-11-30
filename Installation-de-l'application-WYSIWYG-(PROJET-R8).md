@@ -1,7 +1,4 @@
-********EASTOR
-
-
-# Une interface WYSIWYG pour Authoring ImpressJS, Bespoke.js et EAST
+## Une interface WYSIWYG pour Authoring ImpressJS, Bespoke.js et EAST
 
 Savez vous ce que c'est que EAST? Une démo d'une presentation EAST : **http://url-du-site.fr**
 
