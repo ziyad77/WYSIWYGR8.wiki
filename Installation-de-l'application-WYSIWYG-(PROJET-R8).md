@@ -1,24 +1,24 @@
 ## Une interface WYSIWYG pour Authoring ImpressJS, Bespoke.js et EAST
 
-Savez vous ce que c'est que EAST? Une démo d'une presentation EAST : **http://url-du-site.fr**
+Savez vous ce que c'est que EAST? Une démo d'une presentation **EAST **: **http://url-du-site.fr**
 
-Utiliser **EASTOR** http://eastor.fr/editor/
+Utiliser **EASTOR** : http://eastor.fr/editor/
 
 (Fonctionne sous Firefox, Chrome et Safari)
 
-**Site officiel:** http://eastor.fr
+**Site officiel :** http://eastor.fr
 
 Connaitre EASTOR
 
 **Preview :** http://www.youtube.com/watch?v=zA5s8wwme44
 
-**Mail :** aziz.bouhafs@gmail.com z.benmss@gmail.com
+**Mail :** aziz.bouhafs@gmail.com, z.benmss@gmail.com
 
 ###**Construire son EASTOR - Créateur de présentation EAST**
 
 Afin de construire votre propre EASTOR, vous avez besoin de GRUNT =< 0.4.4
 
-Installer la dernière version de GRUNT : npm install -g grunt-cli
+**Installer la dernière version de GRUNT** : npm install -g grunt-cli
 
 **Cloner le git :** git clone git://github.com/ziyad77/WYSIWYGR8.git
 cd wysiwygr8
