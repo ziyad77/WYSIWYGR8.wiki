@@ -1,4 +1,4 @@
-## EASTOR - Modification et Ajout texte au sein d'une slide
+## EASTOR - Modification et ajout de texte au sein d'une slide
 https://www.youtube.com/watch?v=ZyaYqRVkuC4
 
 ## EASTOR - Ajout Photo 
