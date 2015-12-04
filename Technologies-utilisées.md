@@ -18,10 +18,16 @@ Création de la vue pour concevoir un **power point**
 
 # Javascript
 
-ImpressJS : Créer des présentations en HTML avec des transitions du styles 'Preezi'
-BackboneJS : Créer des notes
-Bootstrap : Boite à outils CSS, qui nous a permis de rendre le site responsive
-JQuery : Framework Javascript
-HandlebarsJS : moteur de template du style 'Twig'
-GruntJS : Gestionnaire de taches JavaScript
+ImpressJS : Créer des présentations en HTML avec des transitions du styles 'Preezi'.
+
+BackboneJS : Framework Javascript.
+
+Bootstrap : Boite à outils CSS, qui nous a permis de rendre le site responsive.
+
+JQuery : Framework Javascript.
+
+HandlebarsJS : moteur de template du style 'Twig'.
+
+GruntJS : Gestionnaire de taches JavaScript.
+
 Et d'autres ...
